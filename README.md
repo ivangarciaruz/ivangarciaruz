@@ -10,7 +10,7 @@ Hoy estoy profundizando en **Java 21 + Spring Boot** y preparando la certificaci
 
 ### 🔧 Lo que he construido
 
-- **Motor de cotización multi-tenant (Auto OS):** esquema PostgreSQL con RLS y funciones PL/pgSQL que sostiene 372 precios de 58 servicios para 195 modelos de vehículo, con 99 pruebas automatizadas.
+- **Motor de cotización multi-tenant (Auto OS):** esquema PostgreSQL con RLS y funciones PL/pgSQL que sostiene 372 precios de 58 servicios para 195 modelos de vehículo, con 99 pruebas automatizadas. → [Versión pública con 22 pruebas](https://github.com/ivangarciaruz/autoos-quoting-engine)
 - **Backend de reservas y punto de venta (Club OS):** control de acceso por organización y rol, reservas sin traslape forzadas por la base de datos y ventas transaccionales.
 - **Agente de IA en WhatsApp:** n8n + Meta Cloud API + Claude + Google Calendar, con notificaciones por eventos y webhooks firmados con secretos en Vault.
 
