@@ -2,7 +2,7 @@
 
 **Backend / Full-stack Developer** · Ingeniero Mecatrónico · Puebla, México
 
-Construyo y opero sistemas en producción para clientes reales desde 2024 a través de [StarTec](https://starttec.mx): bases de datos multi-tenant, control de acceso a nivel de base de datos, integraciones por API y agentes de IA en WhatsApp.
+Construyo y opero sistemas en producción para clientes reales desde 2024 a través de [StartTec](https://starttec.mx): bases de datos multi-tenant, control de acceso a nivel de base de datos, integraciones por API y agentes de IA en WhatsApp.
 
 Hoy estoy profundizando en **Java 21 + Spring Boot** y preparando la certificación **Oracle Certified Professional: Java SE 21 Developer**.
 
